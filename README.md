@@ -2,6 +2,8 @@
 
 Use your Mac or iPad as another display for a Windows PC over your local network.
 
+TMV 0.3.0 supports a Mac and iPad connected to the same PC simultaneously, giving you three independent displays including the PC screen. Up to four viewers can connect. Each uses its own resolution and scale; disconnecting one leaves the others connected. Keep **Extend desktop automatically** selected in Windows connection options.
+
 [Download the latest release](https://github.com/J-Taco/taco-monitor-view-releases/releases/latest)
 
 - Windows x64: download and run **TacoMonitorView-Windows-x64.exe**. Select **Set up display driver** once and approve the Windows administrator prompt.
